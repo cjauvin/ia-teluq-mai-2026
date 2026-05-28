@@ -55,6 +55,10 @@ style: |
   pre code { background: transparent; color: #c9d1d9; padding: 0; border-radius: 0; }
   .shadow-img img { border-radius: 4px; box-shadow: 0 4px 16px rgba(0,0,0,0.5); }
   .qr-img img { background: white; padding: 10px; border-radius: 4px; }
+  .center { text-align: center; }
+  .row { display: flex; gap: 1em; align-items: center; justify-content: center; margin-top: 0.4em; }
+  .col { flex: 1; text-align: center; }
+  .arrow { flex: 0 0 auto; font-size: 2.5em; color: #58a6ff; }
 ---
 
 <!-- _class: title -->
@@ -77,13 +81,13 @@ fichiers Markdown.
 
 ---
 
-<div style="text-align: center;">
+<div class="center">
 
 ![w:900](images/workspace.png)
 
 </div>
 
-<p class="small" style="text-align: center;">tmux split — <code>claude code</code> dans un pane, <code>emacs</code> dans l'autre</p>
+<p class="small center">tmux split — <code>claude code</code> dans un pane, <code>emacs</code> dans l'autre</p>
 
 ---
 
@@ -119,9 +123,9 @@ uvx claude-code-transcripts json ~/.claude/projects/.../session.jsonl -o ./trans
 
 # Le résultat
 
-<div style="display: flex; gap: 1.5em; align-items: center; justify-content: center; margin-top: 0.3em;">
+<div class="row">
 
-<div class="shadow-img" style="text-align: center;">
+<div class="shadow-img center">
 
 ![h:460](images/transcript-index.png)
 
@@ -181,33 +185,33 @@ Première mission : créer le cours **INF 1901 — Introduction à l'IA** pour l
 
 # Le défi
 
-<div style="display: flex; gap: 0.5em; align-items: center; justify-content: center; margin-top: 0.4em;">
+<div class="row">
 
-<div style="flex: 1; text-align: center;">
+<div class="col">
 
 ![h:170](images/program.jpg)
 
-<p class="small" style="margin-top: 0.4em;">Programmation classique<br><em>(et IA « classique »)</em></p>
+<p class="small">Programmation classique<br><em>(et IA « classique »)</em></p>
 
 </div>
 
-<div style="flex: 0 0 auto; font-size: 2.5em; color: #58a6ff;">→</div>
+<div class="arrow">→</div>
 
-<div style="flex: 1; text-align: center;">
+<div class="col">
 
 ![h:170](images/linear-regression.png)
 
-<p class="small" style="margin-top: 0.4em;">Apprentissage automatique<br>(machine learning)</p>
+<p class="small">Apprentissage automatique<br>(machine learning)</p>
 
 </div>
 
-<div style="flex: 0 0 auto; font-size: 2.5em; color: #58a6ff;">→</div>
+<div class="arrow">→</div>
 
-<div style="flex: 1; text-align: center;">
+<div class="col">
 
 ![h:170](images/chatgpt.webp)
 
-<p class="small" style="margin-top: 0.4em;">ChatGPT/ LLMs<br>(GenAI)</p>
+<p class="small">ChatGPT/ LLMs<br>(GenAI)</p>
 
 </div>
 
@@ -219,19 +223,19 @@ Tenter de faire comprendre l'évolution et les relations de ces trois domaines, 
 
 # Premières expérimentations avec l'IA : conception d'applets interactives
 
-<div style="text-align: center;">
+<div class="center">
 
 ![h:380](images/knn-applet.png)
 
 </div>
 
-<p class="small" style="text-align: center;">exemple — l'algorithme du <strong>k-NN</strong> (k plus proches voisins)</p>
+<p class="small center">exemple — l'algorithme du <strong>k-NN</strong> (k plus proches voisins)</p>
 
 ---
 
 # Une communauté en ligne pour le cours avec Discord
 
-<div style="text-align: center;">
+<div class="center">
 
 ![h:400](images/discord-1901.png)
 
@@ -241,15 +245,15 @@ Tenter de faire comprendre l'évolution et les relations de ces trois domaines, 
 
 # Application d'annotation pour les travaux notés
 
-<div style="display: flex; gap: 1em; align-items: center; justify-content: center; margin-top: 0.4em;">
+<div class="row">
 
-<div style="text-align: center;">
+<div class="col">
 
 ![h:380](images/encre-rouge.png)
 
 </div>
 
-<div style="text-align: center;">
+<div class="col">
 
 ![h:380](images/encre-rouge-annotated.png)
 
@@ -261,7 +265,7 @@ Tenter de faire comprendre l'évolution et les relations de ces trois domaines, 
 
 # Extension Chrome pour faciliter encore plus le travail
 
-<div style="text-align: center;">
+<div class="center">
 
 ![h:400](images/encre-rouge-chrome-ext.png)
 
@@ -271,15 +275,15 @@ Tenter de faire comprendre l'évolution et les relations de ces trois domaines, 
 
 # Application pour les plans de travail pour les profs  (avec Daniel Lemire)
 
-<div style="display: flex; gap: 1em; align-items: center; justify-content: center; margin-top: 0.4em;">
+<div class="row">
 
-<div style="text-align: center;">
+<div class="col">
 
 ![h:380](images/pdt1.png)
 
 </div>
 
-<div style="text-align: center;">
+<div class="col">
 
 ![h:380](images/pdt2.png)
 
