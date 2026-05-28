@@ -1,0 +1,13 @@
+# Transcripts Claude Code (conversations brutes) — non publiés
+transcript/
+transcript2/
+*.jsonl
+filter_memory.py
+images/transcript-page-*.png
+images/transcript-qr.png
+
+# HTML pré-construit obsolète (reconstruit par GitHub Actions)
+presentation.html
+
+# Divers
+.DS_Store
